@@ -356,3 +356,212 @@ candidate, not a selection.
 [punch-list item PL-19](../review/2026-11-10-pcb-readiness-punch-list.md);
 earlier finding ACC-001 on the accelerometer's start-up time. No hardware,
 firmware or CAD change.
+
+## 2026-11-13  Bake the scan into the cadgang cell as a heightfield; check the top against the scan
+
+The glove-fit "vacuum-formed" enclosure (cadgang cell `vacuum_formed_enclosure`)
+drapes a two-half sheet over the device. cadgang cannot import a mesh and a cell
+cannot read a data file, so `tools/drape_heightfield.py` bakes the scan (top) and
+the `electronics` cell envelope (bottom, no underside scan exists) into
+run-length-coded heightfields pasted into the cell; clearance, thickness, split
+and flange stay live params because the ball dilation runs in the cell. A
+heightfield means no undercuts, which is also what makes it formable. The top is
+NOT checked against the `electronics` cell: its boxes are coarser than the scan
+(one slab over the whole shield to 20.9 mm) and overlap the drape by ~10,700 mm3.
+Re-run the script and re-paste the strings after a new scan.
+
+**Evidence:** export of the top half against `cad/device_scan_top_aligned_2.stl`:
+1st-percentile vertical gap 0.94 mm, 26 of 298k vertices negative, all on steep
+walls; bottom half 0 mm3 clash, 0.45 mm closest gap to the envelope.
+
+## 2026-11-13  Put the lever flexure at y 29.5, not the box enclosure's y 32
+
+In scan 2 the microswitch lever's hooked tip is at x 77.9 only over y 28..30
+(z 6..7.6); by y 32 it has fallen back to x 75.2. A nub at y 32 would press
+air, so the vacuum-formed enclosure's tab sits at y 29.5. That leaves 1.2 mm of
+wall between the tab's U-slot and the edge-thumbwheel slot (y 12..25). The rear
+thumbwheel opening cuts down to z 19 only: cutting to z 16 freed a loose island
+of skin at the shield edge.
+
+**Evidence:** max-x profile of `cad/device_scan_top_aligned_2.stl` in 2 mm y
+bands; cell `vacuum_formed_enclosure` single-body and nub-bridge assertions.
+
+## 2026-11-13 — Enclosure outer smoothing happens on the mesh, not in cadgang
+
+Relaxing the outer heightfield inside cell `vacuum_formed_enclosure` (param
+`smooth`, a blur-and-push-back membrane) turns every ruled-loft facet into a
+distinct bilinear patch, and the cutout, flexure and USB-fillet booleans after
+the loft then exhaust the cadgang kernel (malloc failures, WASM traps) on every
+try. `smooth` stays 0; the STEP keeps the 1.5 mm faceted skin.
+`tools/smooth_shell.py` smooths the exported STL instead: it subdivides twice,
+moves only outer-skin vertices (faces facing away from the glue plane) along
+their normals, never more than 0.3 mm inward, and pins the flange, cut rims and
+USB surrounds. Output: `global_x_vacuum_formed_enclosure_smooth.stl`.
+
+**Evidence:** five evaluates of the cell with `smooth` 8–30 failed in
+intersect/union/subtract/fillet; `smooth` 0 builds and passes all assertions.
+
+## 2026-11-14 — Smooth enclosure is built in Blender, the Random Together way
+
+The mesh Laplacian in `tools/smooth_shell.py` (2026-11-13) left streaks on steep
+walls and could not round the scan's lumps: a heightfield cannot smooth a wall
+sideways. `tools/build_smooth_shell.py` replaces it with the pipeline from
+`Random Together/v3.1/enclosure/blender/build_enclosure.py`: mold → voxel remesh
++ Smooth → outer skin = mold displaced by `t` along its normals, remeshed →
+sheet = (outer ∩ outline) − mold → cutouts. It reads the heightfields, params
+and pencil outlines from the cadgang cell `vacuum_formed_enclosure`.
+
+**Non-obvious constraints**
+- Smoothing erodes bumps, so the mold starts `clr + EXTRA` (0.8 + 1.0 mm) off
+  the parts and is clamped to never drop below `clr`. The smooth shell is
+  therefore up to 1 mm larger per side than the cadgang STEP.
+- A membrane relax that only ever lifts (blur, then max with the fit surface)
+  was tried first and rejected: wherever the sheet touches the scan it copies
+  the scan's lumps exactly.
+- The lever flexure tab and nub are not rebuilt: the `PEN_LEVER` pencil cutout
+  removes that whole wall. The 0.6 mm USB edge fillet is also dropped.
+
+**Evidence:** build of 2026-11-14: both halves manifold, wall 1.60 mm at p5,
+parts-to-shell clearance min 0.99 mm (top) and 1.02 mm (bottom) over 257k
+samples. Outputs: `global_x_enclosure_smooth_{top,bottom,assembled}.stl`.
+
+## 2026-11-14 — Smooth enclosure: stronger smoothing, wider flange, bottom print pose fixed
+
+Follow-up to the entry above, same day (`tools/build_smooth_shell.py`).
+
+- **Bottom print file was a mirror image.** Each half is built in "up"
+  coordinates (u = −z for the bottom); writing that straight out reflects the
+  part. The print-pose bottom now also negates x, i.e. it is turned over about
+  the y axis. The assembled file was always correct.
+- **Smoothing raised** to `MOLD_SMOOTH` 400, `CLOSE_R` 10, `RELAX_S` 4, with
+  `EXTRA` 1.3. `EXTRA` 2.0 was tried and left 1.0 mm of unused margin.
+- **`LAND` 2.0 added to the flange.** At 400 iterations the wall-to-flange
+  fillet ate the 4 mm glue land down to about 2 mm, so the outline grew 2 mm per
+  side to keep it.
+
+**Evidence:** both halves manifold; glue land flat 3 mm in from the outline on
+94–95 % of the straight perimeter (the rest is the USB openings and notch);
+clearance min 1.16 mm (top), 1.07 mm (bottom); wall 1.60 mm at p5.
+
+## 2026-11-14 — Textured scan joins the enclosure in a render scene, not in cadgang
+
+cadgang cannot import a mesh, so the texture-mapped scan cannot live in the
+cells. `tools/build_render_scene.py` (Blender) places the Object Capture model
+in the board frame and adds the smooth enclosure halves, writing
+`global_x_render_scene.glb` (metres) and `global_x_render_scene.blend` (mm).
+
+**Non-obvious constraints**
+- The scan's pose is `cad/device_scan_top_aligned_2.transform.json`, dumped by
+  re-running the 2026-11-13 alignment; its output was byte-identical to
+  `cad/device_scan_top_aligned_2.stl`, so textured and untextured meshes coincide.
+- The source `setA.usdz` (223 MB, 8k textures) is not in the repo; it was built
+  from the first 43 photos of `~/Pictures/Global X Camera/photograma 2` with
+  `tools/photogrammetry/gx_scan.swift`. Textures are downsized to 4k in the outputs.
+- Top side only. The underside scan (`setB`) was left out: its alignment was
+  weaker (13.5° tilt, 3.9 % aspect error against 0.9 % for the top).
+
+## 2026-11-21 — Smooth enclosure after the first test print: wall at the board edge, openings re-cut
+
+The user fitted the 2026-11-14 print on the device (photos `IMG_8996`, `IMG_8997`,
+`IMG_8999`, `IMG_9001` in the repo root) and asked for a much steeper wall with
+the flange practically touching the PCB, a moved camera hole, and more finger
+room at the knob and the limit-switch lever. `tools/build_smooth_shell.py` now:
+
+- **Cuts a vertical wall** `EDGE` 0.5 mm off the bare board (`SIDE` 1.5 mm off
+  anything overhanging it), after the mold smoothing. Outside that line the mold
+  is the glue plane, so the flange locates the board. The outline shrank from
+  112 x 175 to 94.2 x 156.2 mm.
+- **Re-cuts the openings** from constants at the top of the script, measured off
+  the photos: lens centre (36.5, 70.5), USB/CAM switch x 15.5..40, y 106..118,
+  LED hole d 8 at (59.2, 25.6), knob well d 40 on (rw_x, rw_y), and the whole
+  lever / edge-wheel side open above the flange from x 68, y 2..56.
+
+**Non-obvious constraints**
+- The drape pools every node over +-1 node, so the heightfield footprint is 1 mm
+  fat. The wall line uses the footprint eroded by one node plus the exact board
+  rectangle; using the pooled footprint would park the wall 1.8 mm off the board.
+- The wall is made by dropping mold vertices to the glue plane, so it lands
+  within one voxel (0.25 mm) of `EDGE`. The mold is remeshed afterwards because
+  the outer skin is displaced along vertex normals: a wall with no vertices of
+  its own came out about 1.1 mm thick instead of `t`.
+- The rear knob is where the cell has it (23, 55); the Nov 13 pencil outline was
+  off-centre by about (2, 1) mm, which is why two sides had 2.5 mm of finger room.
+- The lens sits 3.8 mm further +x than `lens_x` in both cells.
+
+**Removed:** `LAND` (the wall is cut after the smoothing, so the fillet no longer
+eats the glue land), and the `PEN_RW`, `PEN_LEVER`, `wheel`, `arm` and
+`rear_wheel` cutters, which the new knob well and lever opening contain.
+
+**Deferred:** the corrections live only in the script. The cadgang cells
+`vacuum_formed_enclosure` and `electronics` still carry lens_x 32.7 and the old
+openings, so the STEP export no longer matches the printed shell.
+
+**Evidence:** build of 2026-11-21: both halves manifold and one body each, wall
+1.60 mm at p5, glue land flat on 93-94 % of the perimeter, parts-to-shell
+clearance min 0.40 mm (top, board corner) and 0.36 mm (bottom), 0 samples too
+tight. Positions read off the photos are good to about 1 mm, the knob well
+diameter and wall gaps are choices, and none of it has been printed yet.
+
+## 2026-11-21 — Smooth enclosure: floor the scan with ST's header pins; wider USB; LED slot from the STEP
+
+Second pass the same day, after the user added that the USB openings were tight
+and that they had carved the back-side corners for header pins the scan missed.
+
+- **The scan misses thin pins.** Checked against per-part bounding boxes read
+  from `cad/nucleo_mb1940c.step`, the scan-based TOP field is 3 to 8 mm low over
+  the four corner jumper headers (CN17 to CN20, pins to z 10.16), and low in
+  places over the Morpho rows CN3 and CN15, JP3, CN12, CN1 and CN6.
+  `tools/build_smooth_shell.py` now floors TOP with those ten boxes (`PINS`).
+  Bulk parts agree: CN11 reads 8.7 in the scan against 8.66 in the STEP.
+- **"Back side" was read as the knob side** (the scanned half; the lens is on the
+  other). The lens-side corner feet were already boxes from the same STEP.
+- **USB openings** 13 x 7.5 to 16 x 10.5 mm (`USB`), both ports.
+- **LED opening** is now a 6 x 12 mm slot over LD5 to LD8 as the STEP places them
+  (x 56.4..57.6, y 20.4..28.2). It replaces the d 8 hole at (59.2, 25.6) from the
+  entry above, which was a photo estimate and missed LD5.
+- **Top flange removed under the lever** (x 68..80, y 2..56). The wall line round
+  the lever's hooked tip left ragged slots in it.
+
+**Rejected:** flooring TOP with every STEP solid. U29 (x 41..54, y 19..26) is
+6.2 mm tall in the STEP but the scan shows nothing over 4.8 there and the first
+print fitted, so the STEP is not the board in every detail; only connectors and
+jumpers (CN*, JP*) the scan under-read are used.
+
+**Deferred:** the floor belongs in `tools/drape_heightfield.py`, so the baked
+TOP string and the cadgang cell get it too. It is in the build script only.
+
+**Evidence:** build of 2026-11-21 (third): both halves watertight, 0 clearance
+samples too tight, min 0.40 mm (top) and 0.36 mm (bottom) at the board corners,
+wall 1.60 mm at p5. Not printed yet.
+
+## 2026-11-21 — Smooth enclosure: 3 mm flange that follows the wall, trimmed at the lever and USB
+
+User, after the third build: "flange should be thinner. should be 3mm wide
+everywehre. doesn't need to follow a straight line", then pencil strokes in
+CADgang along the lever side and beside the CN8 USB notch with "trim extra off".
+
+**Now:** `FLANGE = 3.0` in `tools/build_smooth_shell.py`. The outline is the
+wall line offset by wall + flange (`Wo`), cut with a polygon prism made from its
+contour. The outline uses the wall line without whatever stands in an opening
+(`Wn`: lever zone on the top half, both USB plugs), so the flange runs straight
+past the lever at x 75 instead of swelling to x 84, and has no spur beside the
+USB notch. In the lever zone the top half has no flange at all (`lever_floor`
+cuts it inside the wall's outer face); the bottom half's flange carries it.
+The cell's `flange` and `corner_r` are no longer read by this script.
+
+**Rejected:**
+- Clipping with a heightfield-ramp solid: left non-manifold edges on the glue
+  face and a stray plate under the flange.
+- Lifting the mold in the lever zone to clear the flange (`Iv` lift): raised a
+  lip or left a ragged hook. Closing the footprint by 3 nodes plus the
+  `lever_floor` cutter replaced it.
+- Deleting open fins in `clean()`: the leftover defects were doubled sliver
+  faces, not fins. `unsliver()` in the STL writer drops them instead.
+
+**Non-obvious:** the script's own "non-manifold edges" line counts before
+`unsliver()`, so it still prints 6 for the top half; the written STL has 0.
+
+**Evidence:** build of 2026-11-21 (fourth): both STLs one body, 0 edges not
+shared by exactly two faces, 0 clearance samples too tight, min 0.40 mm (top)
+and 0.36 mm (bottom), wall 1.60 mm at p5, outline x -8..77, y -10..144.
+Not printed yet. cadgang cell and STEP export still not updated.

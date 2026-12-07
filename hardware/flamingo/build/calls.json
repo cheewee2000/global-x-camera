@@ -1,0 +1,2143 @@
+[
+[
+"new_board",
+{
+"name": "global-x",
+"copperLayers": 4,
+"overwrite": true
+}
+],
+[
+"set_board_outline",
+{
+"shape": "rect",
+"width": 85.6,
+"height": 53.98,
+"cornerRadius": 3.18
+}
+],
+[
+"place_component",
+{
+"lcsc": "C424571",
+"refdes": "J301",
+"x": 60.067,
+"y": 33.44,
+"rotation": 0,
+"side": "top",
+"value": "BM28B0.6-30DS/2-0.35V(51)",
+"role": "Camera connector: board-to-FPC receptacle, 30 contacts at 0.35 mm, 0.6 mm stacking height;"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C507266",
+"refdes": "U301",
+"x": 68.767,
+"y": 36.03,
+"rotation": 0,
+"side": "top",
+"value": "TLV70028",
+"role": "Sensor 2.8 V regulator, 200 mA LDO, SOT-23-THIN (DDC)"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77009",
+"refdes": "C301",
+"x": 69.95,
+"y": 33.08,
+"rotation": 270,
+"side": "top",
+"value": "1uF",
+"role": "U301 input capacitor, 1 uF 25 V X5R 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77009",
+"refdes": "C302",
+"x": 66.95,
+"y": 38.78,
+"rotation": 90,
+"side": "top",
+"value": "1uF",
+"role": "U301 output capacitor, 1 uF 25 V X5R 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C79924",
+"refdes": "U302",
+"x": 61.517,
+"y": 42.48,
+"rotation": 0,
+"side": "top",
+"value": "TLV70018",
+"role": "Sensor 1.8 V regulator, 200 mA LDO, SOT-23-THIN (DDC)"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77009",
+"refdes": "C303",
+"x": 64.85,
+"y": 41.38,
+"rotation": 0,
+"side": "top",
+"value": "1uF",
+"role": "U302 input capacitor, 1 uF 25 V X5R 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77009",
+"refdes": "C304",
+"x": 58.7,
+"y": 42.08,
+"rotation": 90,
+"side": "top",
+"value": "1uF",
+"role": "U302 output capacitor, 1 uF 25 V X5R 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C69446",
+"refdes": "U303",
+"x": 67.4,
+"y": 28.383,
+"rotation": 0,
+"side": "top",
+"value": "TLV70012",
+"role": "Sensor 1.2 V regulator, 200 mA LDO, SOT-23-THIN (DDC)"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77009",
+"refdes": "C305",
+"x": 65.1,
+"y": 26.08,
+"rotation": 270,
+"side": "top",
+"value": "1uF",
+"role": "U303 input capacitor, 1 uF 25 V X5R 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77009",
+"refdes": "C306",
+"x": 69.7,
+"y": 30.68,
+"rotation": 90,
+"side": "top",
+"value": "1uF",
+"role": "U303 output capacitor, 1 uF 25 V X5R 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77044",
+"refdes": "C307",
+"x": 63.3,
+"y": 37.98,
+"rotation": 90,
+"side": "top",
+"value": "10uF",
+"role": "VANA bulk at the connector, 10 uF 10 V X5R 0603"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C71629",
+"refdes": "C308",
+"x": 65.55,
+"y": 34.18,
+"rotation": 0,
+"side": "top",
+"value": "100nF",
+"role": "VANA 100 nF at the connector, 16 V X7R 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77044",
+"refdes": "C309",
+"x": 67.2,
+"y": 32.68,
+"rotation": 0,
+"side": "top",
+"value": "10uF",
+"role": "VCORE bulk at the connector, 10 uF 10 V X5R 0603"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C71629",
+"refdes": "C310",
+"x": 65.55,
+"y": 35.43,
+"rotation": 0,
+"side": "top",
+"value": "100nF",
+"role": "VCORE 100 nF at the connector, 16 V X7R 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77044",
+"refdes": "C311",
+"x": 60.3,
+"y": 37.98,
+"rotation": 90,
+"side": "top",
+"value": "10uF",
+"role": "VDDIO bulk at the connector, 10 uF 10 V X5R 0603"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C71629",
+"refdes": "C312",
+"x": 61.8,
+"y": 37.43,
+"rotation": 90,
+"side": "top",
+"value": "100nF",
+"role": "VDDIO 100 nF at the connector, 16 V X7R 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C17361989",
+"refdes": "Y301",
+"x": 54.65,
+"y": 40.78,
+"rotation": 180,
+"side": "top",
+"value": "12MHz",
+"role": "Sensor clock: 12 MHz CMOS oscillator, 1.6 to 3.6 V, 2.5 x 2.0 mm"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C71629",
+"refdes": "C313",
+"x": 57.05,
+"y": 42.48,
+"rotation": 90,
+"side": "top",
+"value": "100nF",
+"role": "Oscillator supply decoupling, 100 nF 16 V X7R 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C138002",
+"refdes": "R301",
+"x": 51.8,
+"y": 39.88,
+"rotation": 180,
+"side": "top",
+"value": "33",
+"role": "Oscillator output series resistor, 33 ohm 1% 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C114762",
+"refdes": "R302",
+"x": 58.3,
+"y": 37.43,
+"rotation": 270,
+"side": "top",
+"value": "2.2k",
+"role": "Camera I2C clock pull-up to VO4, 2.2 k 1% 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C114762",
+"refdes": "R303",
+"x": 57.05,
+"y": 40.33,
+"rotation": 270,
+"side": "top",
+"value": "2.2k",
+"role": "Camera I2C data pull-up to VO4, 2.2 k 1% 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C106235",
+"refdes": "R304",
+"x": 66.65,
+"y": 31.18,
+"rotation": 180,
+"side": "top",
+"value": "1k",
+"role": "XSHUTDOWN series resistor, 1.0 k 1% 0402; it stands at the connector end of the line, not "
+}
+],
+[
+"place_component",
+{
+"lcsc": "C82868",
+"refdes": "R305",
+"x": 64.55,
+"y": 28.43,
+"rotation": 270,
+"side": "top",
+"value": "22k",
+"role": "XSHUTDOWN pull-down at the connector, 22 k 1% 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C106235",
+"refdes": "R306",
+"x": 55.6,
+"y": 29.48,
+"rotation": 270,
+"side": "top",
+"value": "1k",
+"role": "Strobe series resistor, 1.0 k 1% 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C5355463",
+"refdes": "D501",
+"x": 32.0,
+"y": 41.58,
+"rotation": 0,
+"side": "top",
+"value": "A-SP1513R6GHB1C-A01-2A",
+"role": "RGB status LED, common anode, 3.2 x 2.8 mm gull-wing, mounted lens-down over a hole so it "
+}
+],
+[
+"place_component",
+{
+"lcsc": "C106235",
+"refdes": "R501",
+"x": 35.0,
+"y": 42.38,
+"rotation": 0,
+"side": "top",
+"value": "1k",
+"role": "1k 0402: current limit for the red LED, between its cathode and the module pin that sinks "
+}
+],
+[
+"place_component",
+{
+"lcsc": "C276273",
+"refdes": "R502",
+"x": 35.0,
+"y": 40.78,
+"rotation": 0,
+"side": "top",
+"value": "510",
+"role": "510 0402: current limit for the green LED, between its cathode and the module pin that sin"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C276273",
+"refdes": "R503",
+"x": 29.0,
+"y": 40.78,
+"rotation": 180,
+"side": "top",
+"value": "510",
+"role": "510 0402: current limit for the blue LED, between its cathode and the module pin that sink"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C9900231729",
+"refdes": "U201",
+"x": 40.95,
+"y": 24.53,
+"rotation": 90,
+"side": "top",
+"value": "ESP32-P4-Module",
+"role": "Waveshare ESP32-P4-Module, plain 16 MB variant with no antenna connector: ESP32-P4NRW32X a"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77042",
+"refdes": "C201",
+"x": 27.25,
+"y": 8.93,
+"rotation": 270,
+"side": "top",
+"value": "22uF",
+"role": "22 uF 6.3 V X5R 0603: 3.3 V bulk for module pads 84 to 86; one of the buck-boost's two out"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77042",
+"refdes": "C202",
+"x": 65.65,
+"y": 51.6,
+"rotation": 0,
+"side": "top",
+"value": "22uF",
+"role": "22 uF 6.3 V X5R 0603: the second of the buck-boost's output capacitors; it stands in the r"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C71629",
+"refdes": "C203",
+"x": 28.75,
+"y": 9.53,
+"rotation": 270,
+"side": "top",
+"value": "100nF",
+"role": "100 nF 16 V X7R 0402: 3.3 V and VBAT decoupling for module pads 84 and 85"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C114759",
+"refdes": "R201",
+"x": 47.65,
+"y": 4.23,
+"rotation": 0,
+"side": "top",
+"value": "1.5k",
+"role": "1.5 k 1% 0402: pull-down on the radio chip's enable (module pad 82), keeps the radio off u"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C105871",
+"refdes": "R204",
+"x": 47.15,
+"y": 40.23,
+"rotation": 90,
+"side": "top",
+"value": "4.7k",
+"role": "4.7 k 1% 0402: pull-up on BOOT (GPIO35, module pad 62) to 3.3 V; no capacitor"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C116602",
+"refdes": "F201",
+"x": 48.1,
+"y": 2.68,
+"rotation": 0,
+"side": "top",
+"value": "0.35A PTC",
+"role": "resettable fuse 0603, 0.35 A hold: between the cell's positive terminal and the charging c"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C106235",
+"refdes": "R203",
+"x": 45.45,
+"y": 41.13,
+"rotation": 180,
+"side": "top",
+"value": "1k",
+"role": "1.0 k 1% 0402: in series with UART RX, between the contact and module pad 65"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C106235",
+"refdes": "R202",
+"x": 45.45,
+"y": 39.83,
+"rotation": 0,
+"side": "top",
+"value": "1k",
+"role": "1.0 k 1% 0402: in series with UART TX, between module pad 64 and the contact"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C276273",
+"refdes": "R205",
+"x": 48.85,
+"y": 39.78,
+"rotation": 180,
+"side": "top",
+"value": "510",
+"role": "510 0402: in series with BOOT, between the contact and the node of module pad 62 and its p"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C183004",
+"refdes": "Q101",
+"x": 18.221,
+"y": 40.98,
+"rotation": 180,
+"side": "top",
+"value": "SI2333DDS",
+"role": "Latch P-FET in the cell line: source on the cell, drain on the latched node"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C93943",
+"refdes": "R101",
+"x": 15.6,
+"y": 40.78,
+"rotation": 270,
+"side": "top",
+"value": "47k",
+"role": "Latch gate to source"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77011",
+"refdes": "C101",
+"x": 16.6,
+"y": 43.38,
+"rotation": 180,
+"side": "top",
+"value": "220nF",
+"role": "Latch gate to source, 16 V X7R"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77023",
+"refdes": "C102",
+"x": 19.4,
+"y": 43.38,
+"rotation": 0,
+"side": "top",
+"value": "22nF",
+"role": "Latch gate to drain (soft start), 50 V X7R"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C60490",
+"refdes": "R102",
+"x": 13.6,
+"y": 43.38,
+"rotation": 0,
+"side": "top",
+"value": "10k",
+"role": "Shutter NO contact to the latch gate"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C60490",
+"refdes": "R103",
+"x": 21.4,
+"y": 41.98,
+"rotation": 270,
+"side": "top",
+"value": "10k",
+"role": "HOLD FET drain (force-on node) to the latch gate"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77044",
+"refdes": "C103",
+"x": 9.6,
+"y": 41.58,
+"rotation": 0,
+"side": "top",
+"value": "10uF",
+"role": "Trigger capacitor, switch common to ground, 10 V X5R"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C106235",
+"refdes": "R104",
+"x": 5.1,
+"y": 41.58,
+"rotation": 90,
+"side": "top",
+"value": "1k",
+"role": "Trigger capacitor reset, switch NC contact to ground"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C142518",
+"refdes": "Q102",
+"x": 23.8,
+"y": 41.451,
+"rotation": 270,
+"side": "top",
+"value": "SI2312CDS",
+"role": "HOLD N-FET: pulls the latch gate low through R103 while firmware holds power on"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C60490",
+"refdes": "R105",
+"x": 26.2,
+"y": 41.38,
+"rotation": 90,
+"side": "top",
+"value": "10k",
+"role": "HOLD FET gate pull-down"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C2845237",
+"refdes": "U101",
+"x": 66.175,
+"y": 47.48,
+"rotation": 180,
+"side": "top",
+"value": "TPS63802",
+"role": "3.3 V buck-boost regulator, VLATCH to 3V3"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C269773",
+"refdes": "L101",
+"x": 63.5,
+"y": 47.48,
+"rotation": 90,
+"side": "top",
+"value": "0.47uH",
+"role": "Buck-boost coil, 2.0 x 1.6 x 1.0 mm"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77044",
+"refdes": "C104",
+"x": 65.65,
+"y": 44.91,
+"rotation": 0,
+"side": "top",
+"value": "10uF",
+"role": "Buck-boost input capacitor, 10 V X5R"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77044",
+"refdes": "C105",
+"x": 65.65,
+"y": 43.36,
+"rotation": 0,
+"side": "top",
+"value": "10uF",
+"role": "Buck-boost input capacitor, 10 V X5R"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77042",
+"refdes": "C106",
+"x": 65.65,
+"y": 50.05,
+"rotation": 0,
+"side": "top",
+"value": "22uF",
+"role": "Buck-boost output capacitor at the regulator, 6.3 V X5R"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C137958",
+"refdes": "R107",
+"x": 68.57,
+"y": 49.18,
+"rotation": 180,
+"side": "top",
+"value": "560k",
+"role": "Feedback divider, top"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C60491",
+"refdes": "R108",
+"x": 68.57,
+"y": 47.98,
+"rotation": 0,
+"side": "top",
+"value": "100k",
+"role": "Feedback divider, bottom"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C138033",
+"refdes": "R109",
+"x": 68.57,
+"y": 45.58,
+"rotation": 180,
+"side": "top",
+"value": "1M",
+"role": "Regulator enable divider, top"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C137937",
+"refdes": "R110",
+"x": 68.57,
+"y": 46.78,
+"rotation": 0,
+"side": "top",
+"value": "750k",
+"role": "Regulator enable divider, bottom"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C106235",
+"refdes": "R111",
+"x": 62.5,
+"y": 50.03,
+"rotation": 180,
+"side": "top",
+"value": "1k",
+"role": "1.0 k 1% 0402: bleed on the 3.3 V rail, so the rail and the enable pin fall quickly after "
+}
+],
+[
+"place_component",
+{
+"lcsc": "C60490",
+"refdes": "R112",
+"x": 44.55,
+"y": 9.98,
+"rotation": 0,
+"side": "top",
+"value": "10k",
+"role": "Module enable pull-up to 3.3 V"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C71629",
+"refdes": "C108",
+"x": 42.85,
+"y": 9.53,
+"rotation": 270,
+"side": "top",
+"value": "100nF",
+"role": "Module enable capacitor, 16 V X7R"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C60490",
+"refdes": "R113",
+"x": 55.5,
+"y": 21.53,
+"rotation": 90,
+"side": "top",
+"value": "10k",
+"role": "10 k 1% 0402: top of the cell-sense divider, from the latched node"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C105871",
+"refdes": "R114",
+"x": 55.5,
+"y": 23.68,
+"rotation": 90,
+"side": "top",
+"value": "4.7k",
+"role": "4.7 k 1% 0402: bottom of the cell-sense divider"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C428492",
+"refdes": "J401",
+"x": 77.931,
+"y": 26.958,
+"rotation": 270,
+"side": "top",
+"value": "503398-1892",
+"role": "microSD socket, push-push, 1.28 mm high, with card-detect switch"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77044",
+"refdes": "C403",
+"x": 81.9,
+"y": 18.68,
+"rotation": 180,
+"side": "top",
+"value": "10uF",
+"role": "Card rail bulk capacitor at the socket, 10 uF 10 V X5R 0603"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C71629",
+"refdes": "C404",
+"x": 84.2,
+"y": 18.68,
+"rotation": 270,
+"side": "top",
+"value": "100nF",
+"role": "Card rail bypass at the socket, 100 nF 16 V X7R 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C60490",
+"refdes": "R402",
+"x": 84.2,
+"y": 35.28,
+"rotation": 270,
+"side": "top",
+"value": "10k",
+"role": "Pull-up on SD CMD to 3.3 V"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C60490",
+"refdes": "R403",
+"x": 82.95,
+"y": 16.73,
+"rotation": 90,
+"side": "top",
+"value": "10k",
+"role": "Pull-up on SD D0 to 3.3 V"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C60490",
+"refdes": "R404",
+"x": 84.2,
+"y": 16.53,
+"rotation": 90,
+"side": "top",
+"value": "10k",
+"role": "Pull-up on SD D1 to 3.3 V"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C60490",
+"refdes": "R405",
+"x": 82.95,
+"y": 35.28,
+"rotation": 270,
+"side": "top",
+"value": "10k",
+"role": "Pull-up on SD D2 to 3.3 V"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C60490",
+"refdes": "R406",
+"x": 81.7,
+"y": 35.28,
+"rotation": 270,
+"side": "top",
+"value": "10k",
+"role": "Pull-up on SD D3 to 3.3 V"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C5366550",
+"refdes": "U601",
+"x": 81.0,
+"y": 12.53,
+"rotation": 270,
+"side": "top",
+"value": "RV-3032-C7",
+"role": "Real-time clock with built-in crystal, I2C address 0x51"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C71629",
+"refdes": "C601",
+"x": 83.6,
+"y": 12.08,
+"rotation": 0,
+"side": "top",
+"value": "100nF",
+"role": "RTC supply decoupling, 100 nF 16 V X7R 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77009",
+"refdes": "C602",
+"x": 80.35,
+"y": 15.68,
+"rotation": 90,
+"side": "top",
+"value": "1uF",
+"role": "RTC backup pin capacitor, 1 uF 25 V X5R 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C106235",
+"refdes": "R601",
+"x": 48.65,
+"y": 42.23,
+"rotation": 270,
+"side": "top",
+"value": "1k",
+"role": "RTC backup pin series resistor from the raw cell, 1 k 1% 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C105871",
+"refdes": "R604",
+"x": 79.25,
+"y": 5.88,
+"rotation": 90,
+"side": "top",
+"value": "4.7k",
+"role": "I2C data pull-up to 3.3 V, 4.7 k 1% 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C189624",
+"refdes": "U602",
+"x": 80.0,
+"y": 8.33,
+"rotation": 270,
+"side": "top",
+"value": "LIS2DW12",
+"role": "3-axis accelerometer for orientation, I2C address 0x19"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C71629",
+"refdes": "C603",
+"x": 82.81,
+"y": 8.33,
+"rotation": 270,
+"side": "top",
+"value": "100nF",
+"role": "Orientation sensor I/O supply decoupling, 100 nF 16 V X7R 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C71629",
+"refdes": "C604",
+"x": 81.8,
+"y": 8.33,
+"rotation": 270,
+"side": "top",
+"value": "100nF",
+"role": "Orientation sensor core supply decoupling, 100 nF 16 V X7R 0402"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77044",
+"refdes": "C605",
+"x": 84.09,
+"y": 8.33,
+"rotation": 270,
+"side": "top",
+"value": "10uF",
+"role": "Orientation sensor core supply bulk capacitor, 10 uF 10 V X5R 0603"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C470766",
+"refdes": "RV501",
+"x": 77.6,
+"y": 46.08,
+"rotation": 0,
+"side": "top",
+"value": "RK10J11R0A0H",
+"role": "ASA dial: 10k thumbwheel, read in 4 zones; detent is in the enclosure"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C370980",
+"refdes": "RV502",
+"x": 35.0,
+"y": 49.38,
+"rotation": 0,
+"side": "top",
+"value": "RS30111A602N",
+"role": "Exposure slider: 10k linear, 30 mm travel"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C77110",
+"refdes": "L701",
+"x": 30.75,
+"y": 8.58,
+"rotation": 270,
+"side": "top",
+"value": "6.8nH",
+"role": "Antenna series match (Walsin datasheet p.3)"
+}
+],
+[
+"place_component",
+{
+"lcsc": "C127629",
+"refdes": "AE701",
+"x": 33.0,
+"y": 3.78,
+"rotation": 0,
+"side": "top",
+"value": "RFANT3216120A5T",
+"role": "2.4 GHz chip antenna, replaces the printed antenna"
+}
+],
+[
+"connect_pins",
+{
+"net": "3V3",
+"pins": [
+"C106.1",
+"C201.1",
+"C202.1",
+"C203.1",
+"C301.1",
+"C303.1",
+"C305.1",
+"C403.1",
+"C404.1",
+"C601.1",
+"C603.1",
+"C604.1",
+"C605.1",
+"J401.4",
+"R107.1",
+"R111.1",
+"R112.2",
+"R204.2",
+"R402.1",
+"R403.1",
+"R404.1",
+"R405.1",
+"R406.1",
+"R604.1",
+"RV501.1",
+"RV502.1",
+"U101.6",
+"U201.84",
+"U201.85",
+"U201.86",
+"U301.1",
+"U301.3",
+"U302.1",
+"U302.3",
+"U303.1",
+"U303.3",
+"U601.6",
+"U602.10",
+"U602.2",
+"U602.3",
+"U602.9"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "ADC_SPARE",
+"pins": [
+"U201.32"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "ANT_FEED",
+"pins": [
+"AE701.1",
+"L701.2"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "BOOT",
+"pins": [
+"R205.1"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "BOOT_M",
+"pins": [
+"R204.1",
+"R205.2",
+"U201.62"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CAM_1V2",
+"pins": [
+"C306.1",
+"C309.1",
+"C310.1",
+"J301.14",
+"U303.5"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CAM_1V8",
+"pins": [
+"C304.1",
+"C311.1",
+"C312.1",
+"C313.1",
+"J301.18",
+"U302.5",
+"Y301.1",
+"Y301.4"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CAM_2V8",
+"pins": [
+"C302.1",
+"C307.1",
+"C308.1",
+"J301.16",
+"U301.5"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CAM_CLK",
+"pins": [
+"J301.2",
+"R301.2"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CAM_CLK_OSC",
+"pins": [
+"R301.1",
+"Y301.3"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CAM_GPIO0",
+"pins": [
+"J301.19"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CAM_SCL",
+"pins": [
+"J301.28",
+"R302.2",
+"U201.73"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CAM_SDA",
+"pins": [
+"J301.29",
+"R303.2",
+"U201.74"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CAM_STROBE",
+"pins": [
+"J301.20",
+"R306.1"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CAM_STROBE_M",
+"pins": [
+"R306.2",
+"U201.76"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CAM_XSHUT",
+"pins": [
+"J301.13",
+"R304.2",
+"R305.1"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CAM_XSHUT_M",
+"pins": [
+"R304.1",
+"U201.75"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CELL_SENSE",
+"pins": [
+"R113.2",
+"R114.1",
+"U201.31"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CONTACT_BAT",
+"pins": [
+"F201.2"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CSI_CK_N",
+"pins": [
+"J301.7",
+"U201.44"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CSI_CK_P",
+"pins": [
+"J301.8",
+"U201.43"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CSI_D0_N",
+"pins": [
+"J301.11",
+"U201.41"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CSI_D0_P",
+"pins": [
+"J301.10",
+"U201.42"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CSI_D1_N",
+"pins": [
+"J301.4",
+"U201.45"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "CSI_D1_P",
+"pins": [
+"J301.5",
+"U201.46"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "DIAL_ASA",
+"pins": [
+"RV501.2",
+"U201.30"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "DIAL_EXP",
+"pins": [
+"RV502.2",
+"U201.29"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "EN",
+"pins": [
+"C108.1",
+"R112.1",
+"U201.87"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "FORCE_ON",
+"pins": [
+"Q102.3",
+"R103.1"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "GND",
+"pins": [
+"C103.2",
+"C104.2",
+"C105.2",
+"C106.2",
+"C108.2",
+"C201.2",
+"C202.2",
+"C203.2",
+"C301.2",
+"C302.2",
+"C303.2",
+"C304.2",
+"C305.2",
+"C306.2",
+"C307.2",
+"C308.2",
+"C309.2",
+"C310.2",
+"C311.2",
+"C312.2",
+"C313.2",
+"C403.2",
+"C404.2",
+"C601.2",
+"C602.2",
+"C603.2",
+"C604.2",
+"C605.2",
+"J301.1",
+"J301.12",
+"J301.15",
+"J301.17",
+"J301.27",
+"J301.3",
+"J301.30",
+"J301.31",
+"J301.32",
+"J301.33",
+"J301.34",
+"J301.6",
+"J301.9",
+"J401.10",
+"J401.11",
+"J401.6",
+"Q102.2",
+"R104.2",
+"R105.2",
+"R108.2",
+"R110.2",
+"R111.2",
+"R114.2",
+"R201.2",
+"R305.2",
+"RV501.3",
+"RV501.6",
+"RV502.3",
+"RV502.4",
+"RV502.5",
+"U101.2",
+"U101.3",
+"U101.8",
+"U201.1",
+"U201.15",
+"U201.3",
+"U201.33",
+"U201.40",
+"U201.47",
+"U201.52",
+"U201.83",
+"U301.2",
+"U301.4",
+"U302.2",
+"U302.4",
+"U303.2",
+"U303.4",
+"U601.4",
+"U601.5",
+"U602.5",
+"U602.6",
+"U602.7",
+"U602.8",
+"Y301.2"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "HOLD",
+"pins": [
+"Q102.1",
+"R105.1",
+"U201.55"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "I2C_SCL",
+"pins": [
+"U201.17",
+"U601.8",
+"U602.1"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "I2C_SDA",
+"pins": [
+"R604.2",
+"U201.18",
+"U601.2",
+"U602.4"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "LATCH_GATE",
+"pins": [
+"C101.1",
+"C102.1",
+"Q101.1",
+"R101.1",
+"R102.2",
+"R103.2"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "LED_B",
+"pins": [
+"R503.2",
+"U201.58"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "LED_B_K",
+"pins": [
+"D501.2",
+"R503.1"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "LED_G",
+"pins": [
+"R502.2",
+"U201.57"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "LED_G_K",
+"pins": [
+"D501.3",
+"R502.1"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "LED_R",
+"pins": [
+"R501.2",
+"U201.56"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "LED_R_K",
+"pins": [
+"D501.4",
+"R501.1"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "RADIO_EN",
+"pins": [
+"R201.1",
+"U201.82"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "REG_EN",
+"pins": [
+"R109.2",
+"R110.1",
+"U101.1"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "REG_FB",
+"pins": [
+"R107.2",
+"R108.1",
+"U101.4"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "REG_L1",
+"pins": [
+"L101.1",
+"U101.9"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "REG_L2",
+"pins": [
+"L101.2",
+"U101.7"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "RF_OUT",
+"pins": [
+"L701.1",
+"U201.2"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "RTC_VBAT",
+"pins": [
+"C602.1",
+"R601.2",
+"U601.1"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "SD_CD",
+"pins": [
+"J401.9",
+"U201.22"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "SD_CLK",
+"pins": [
+"J401.5",
+"U201.25"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "SD_CMD",
+"pins": [
+"J401.3",
+"R402.2",
+"U201.26"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "SD_D0",
+"pins": [
+"J401.7",
+"R403.2",
+"U201.24"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "SD_D1",
+"pins": [
+"J401.8",
+"R404.2",
+"U201.23"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "SD_D2",
+"pins": [
+"J401.1",
+"R405.2",
+"U201.28"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "SD_D3",
+"pins": [
+"J401.2",
+"R406.2",
+"U201.27"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "SHUTTER_COM",
+"pins": [
+"C103.1"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "SHUTTER_NC",
+"pins": [
+"R104.1"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "SHUTTER_NO",
+"pins": [
+"R102.1"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "TP_GPIO4",
+"pins": [
+"U201.19"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "TP_GPIO5",
+"pins": [
+"U201.20"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "UART_RX",
+"pins": [
+"R203.1"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "UART_RX_M",
+"pins": [
+"R203.2",
+"U201.65"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "UART_TX",
+"pins": [
+"R202.2"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "UART_TX_M",
+"pins": [
+"R202.1",
+"U201.64"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "VCELL",
+"pins": [
+"C101.2",
+"F201.1",
+"Q101.2",
+"R101.2",
+"R601.1"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "VLATCH",
+"pins": [
+"C102.2",
+"C104.1",
+"C105.1",
+"D501.1",
+"Q101.3",
+"R109.1",
+"R113.1",
+"U101.10"
+]
+}
+],
+[
+"connect_pins",
+{
+"net": "VO4",
+"pins": [
+"R302.1",
+"R303.1",
+"U201.66"
+]
+}
+],
+[
+"add_mounting_hole",
+{
+"x": 32.0,
+"y": 41.58,
+"drill": 2.1,
+"padDiameter": 2.1,
+"plated": false
+}
+],
+[
+"add_mounting_hole",
+{
+"x": 9.4,
+"y": 7.38,
+"drill": 3.2,
+"padDiameter": 3.2,
+"plated": false
+}
+],
+[
+"add_mounting_hole",
+{
+"x": 22.4,
+"y": 7.38,
+"drill": 3.2,
+"padDiameter": 3.2,
+"plated": false
+}
+],
+[
+"add_mounting_hole",
+{
+"x": 60.067,
+"y": 30.34,
+"drill": 1.6,
+"padDiameter": 1.6,
+"plated": false,
+"slotLength": 7.1,
+"rotation": 0
+}
+],
+[
+"add_mounting_hole",
+{
+"x": 60.067,
+"y": 22.74,
+"drill": 1.6,
+"padDiameter": 1.6,
+"plated": false,
+"slotLength": 7.1,
+"rotation": 0
+}
+],
+[
+"add_mounting_hole",
+{
+"x": 57.317,
+"y": 26.54,
+"drill": 1.6,
+"padDiameter": 1.6,
+"plated": false,
+"slotLength": 9.2,
+"rotation": 90
+}
+],
+[
+"add_mounting_hole",
+{
+"x": 62.817,
+"y": 26.54,
+"drill": 1.6,
+"padDiameter": 1.6,
+"plated": false,
+"slotLength": 9.2,
+"rotation": 90
+}
+],
+[
+"add_keepout",
+{
+"layers": "all",
+"polygon": [
+{
+"x": 56.517,
+"y": 31.139999999999997
+},
+{
+"x": 63.617,
+"y": 31.139999999999997
+},
+{
+"x": 63.617,
+"y": 21.939999999999998
+},
+{
+"x": 56.517,
+"y": 21.939999999999998
+}
+]
+}
+],
+[
+"add_keepout",
+{
+"layers": [
+"F.Cu",
+"In1.Cu",
+"In2.Cu",
+"B.Cu"
+],
+"polygon": [
+{
+"x": 28.4,
+"y": 6.779999999999994
+},
+{
+"x": 38.4,
+"y": 6.779999999999994
+},
+{
+"x": 38.4,
+"y": 0.0
+},
+{
+"x": 28.4,
+"y": 0.0
+}
+],
+"copper": false,
+"via": false,
+"pour": true
+}
+],
+[
+"add_silk_line",
+{
+"layer": "F.Silk",
+"start": {
+"x": 1.0,
+"y": 38.48
+},
+"end": {
+"x": 25.1,
+"y": 38.48
+},
+"width": 0.15
+}
+],
+[
+"add_silk_line",
+{
+"layer": "F.Silk",
+"start": {
+"x": 25.1,
+"y": 38.48
+},
+"end": {
+"x": 25.1,
+"y": 1.9799999999999969
+},
+"width": 0.15
+}
+],
+[
+"add_silk_line",
+{
+"layer": "F.Silk",
+"start": {
+"x": 25.1,
+"y": 1.9799999999999969
+},
+"end": {
+"x": 1.0,
+"y": 1.9799999999999969
+},
+"width": 0.15
+}
+],
+[
+"add_silk_line",
+{
+"layer": "F.Silk",
+"start": {
+"x": 1.0,
+"y": 1.9799999999999969
+},
+"end": {
+"x": 1.0,
+"y": 38.48
+},
+"width": 0.15
+}
+],
+[
+"add_silk_line",
+{
+"layer": "F.Silk",
+"width": 0.15,
+"polyline": [
+{
+"x": 2.9000000000000004,
+"y": 53.83
+},
+{
+"x": 2.9000000000000004,
+"y": 46.18
+},
+{
+"x": 11.1,
+"y": 46.18
+},
+{
+"x": 11.1,
+"y": 53.83
+}
+]
+}
+],
+[
+"add_silk_text",
+{
+"text": "CELL 24.1 x 36.5",
+"x": 13.05,
+"y": 20.229999999999997,
+"layer": "F.Silk",
+"height": 1.0
+}
+],
+[
+"save_board",
+{}
+]
+]

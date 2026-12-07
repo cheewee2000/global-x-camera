@@ -1,0 +1,255 @@
+{
+ "RC0402JR-070RL": {
+  "lcsc": "C60485",
+  "stock": 8890849,
+  "model": "RC0402JR-070RL",
+  "lib": "expand"
+ },
+ "BM28B0.6-30DS/2-0.35V(51)": {
+  "lcsc": "C424571",
+  "stock": 74459,
+  "model": "BM28B0.6-30DS/2-0.35V(51)",
+  "lib": "expand"
+ },
+ "TLV70028DDCR": {
+  "lcsc": "C507266",
+  "stock": 17404,
+  "model": "TLV70028DDCR",
+  "lib": "expand"
+ },
+ "GRM155R61E105KA12D": {
+  "lcsc": "C77009",
+  "stock": 593767,
+  "model": "GRM155R61E105KA12D",
+  "lib": "expand"
+ },
+ "TLV70018DDCR": {
+  "lcsc": "C79924",
+  "stock": 4110,
+  "model": "TLV70018DDCR",
+  "lib": "expand"
+ },
+ "TLV70012DDCR": {
+  "lcsc": "C2940624",
+  "stock": 791,
+  "model": "TPTLV70012DDCR",
+  "lib": "expand"
+ },
+ "GRM188R61A106KE69D": {
+  "lcsc": "C77044",
+  "stock": 760351,
+  "model": "GRM188R61A106KE69D",
+  "lib": "expand"
+ },
+ "GRM155R71C104KA88D": {
+  "lcsc": "C71629",
+  "stock": 1171368,
+  "model": "GRM155R71C104KA88D",
+  "lib": "expand"
+ },
+ "ECS-2520MVLC-120-CN-TR": {
+  "lcsc": "C17361989",
+  "stock": 42,
+  "model": "ECS-2520MVLC-120-CN-TR",
+  "lib": "expand"
+ },
+ "RC0402FR-0733RL": {
+  "lcsc": "C138002",
+  "stock": 3871671,
+  "model": "RC0402FR-0733RL",
+  "lib": "expand"
+ },
+ "RC0402FR-072K2L": {
+  "lcsc": "C114762",
+  "stock": 146893,
+  "model": "RC0402FR-072K2L",
+  "lib": "expand"
+ },
+ "RC0402FR-071KL": {
+  "lcsc": "C106235",
+  "stock": 7038141,
+  "model": "RC0402FR-071KL",
+  "lib": "expand"
+ },
+ "RC0402FR-0722KL": {
+  "lcsc": "C82868",
+  "stock": 4018063,
+  "model": "RC0402FR-0722KL",
+  "lib": "expand"
+ },
+ "RC0402FR-07100KL": {
+  "lcsc": "C60491",
+  "stock": 13332876,
+  "model": "RC0402FR-07100KL",
+  "lib": "expand"
+ },
+ "RK10J11E0034": {
+  "lcsc": "C470643",
+  "stock": 3569,
+  "model": "RK10J11E0034",
+  "lib": "expand"
+ },
+ "XZMDKCBDDG45S-9": {
+  "lcsc": "C5355400",
+  "stock": 0,
+  "model": "XZMDKCBDDG45S-9",
+  "lib": "expand"
+ },
+ "RC0402FR-07510RL": {
+  "lcsc": "C276273",
+  "stock": 2930346,
+  "model": "RC0402FR-07510RL",
+  "lib": "expand"
+ },
+ "ESP32-P4-Module SKU 28101": {
+  "lcsc": "C9900306582",
+  "stock": 0,
+  "model": "ESP32-P4-Module-16MB SKU:28101",
+  "lib": "expand"
+ },
+ "GRM188R60J226MEA0D": {
+  "lcsc": "C77042",
+  "stock": 222758,
+  "model": "GRM188R60J226MEA0D",
+  "lib": "expand"
+ },
+ "RC0402FR-071K5L": {
+  "lcsc": "C114759",
+  "stock": 2834400,
+  "model": "RC0402FR-071K5L",
+  "lib": "expand"
+ },
+ "RC0402FR-074K7L": {
+  "lcsc": "C105871",
+  "stock": 12911608,
+  "model": "RC0402FR-074K7L",
+  "lib": "expand"
+ },
+ "MF-FSMF035X-2": {
+  "lcsc": "C116602",
+  "stock": 26175,
+  "model": "MF-FSMF035X-2",
+  "lib": "expand"
+ },
+ "GRP292434-1C-3.7V-210mAh": null,
+ "TPD1E10B06DYAR": {
+  "lcsc": "C3013901",
+  "stock": 17057,
+  "model": "TPD1E10B06DYARQ1",
+  "lib": "expand"
+ },
+ "SI2333DDS-T1-GE3": {
+  "lcsc": "C5122041",
+  "stock": 7390,
+  "model": "SI2333DDS",
+  "lib": "expand"
+ },
+ "RC0402FR-0747KL": {
+  "lcsc": "C93943",
+  "stock": 4895968,
+  "model": "RC0402FR-0747KL",
+  "lib": "expand"
+ },
+ "GRM155R71C224KA12D": {
+  "lcsc": "C77011",
+  "stock": 53741,
+  "model": "GRM155R71C224KA12D",
+  "lib": "expand"
+ },
+ "GRM155R71H223KA12D": {
+  "lcsc": "C77023",
+  "stock": 322902,
+  "model": "GRM155R71H223KA12D",
+  "lib": "expand"
+ },
+ "RC0402FR-0710KL": {
+  "lcsc": "C60490",
+  "stock": 7198721,
+  "model": "RC0402FR-0710KL",
+  "lib": "expand"
+ },
+ "D2MQ-4L-105-1": {
+  "lcsc": "C3821329",
+  "stock": 0,
+  "model": "D2MQ-4L-105-1-R",
+  "lib": "expand"
+ },
+ "SI2312CDS-T1-GE3": {
+  "lcsc": "C142518",
+  "stock": 8753,
+  "model": "SI2312CDS-T1-GE3",
+  "lib": "expand"
+ },
+ "TPS63802DLAR": {
+  "lcsc": "C2845237",
+  "stock": 19094,
+  "model": "TPS63802DLAR",
+  "lib": "expand"
+ },
+ "DFE201610E-R47M=P2": {
+  "lcsc": "C5832340",
+  "stock": 61244,
+  "model": "FTC201610SR47MBCA",
+  "lib": "expand"
+ },
+ "RC0402FR-07560KL": {
+  "lcsc": "C137958",
+  "stock": 12590,
+  "model": "RC0402FR-07560KL",
+  "lib": "expand"
+ },
+ "RC0402FR-071ML": {
+  "lcsc": "C138033",
+  "stock": 6908785,
+  "model": "RC0402FR-071ML",
+  "lib": "expand"
+ },
+ "RC0402FR-07750KL": {
+  "lcsc": "C137937",
+  "stock": 229827,
+  "model": "RC0402FR-07750KL",
+  "lib": "expand"
+ },
+ "TPS62825DMQR": {
+  "lcsc": "C2650334",
+  "stock": 3527,
+  "model": "TPS62825DMQR",
+  "lib": "expand"
+ },
+ "RC0402FR-07453KL": {
+  "lcsc": "C137978",
+  "stock": 1,
+  "model": "RC0402FR-07453KL",
+  "lib": "expand"
+ },
+ "GRM1555C1H121JA01D": {
+  "lcsc": "C76949",
+  "stock": 0,
+  "model": "GRM1555C1H121JA01D",
+  "lib": "expand"
+ },
+ "503398-1892": {
+  "lcsc": "C428492",
+  "stock": 1987,
+  "model": "5033981892",
+  "lib": "expand"
+ },
+ "TPD6E05U06RVZR": {
+  "lcsc": "C962978",
+  "stock": 13408,
+  "model": "TPD6E05U06RVZR",
+  "lib": "expand"
+ },
+ "RV-3032-C7-32.768KHZ-2.5PPM-TA-QC": {
+  "lcsc": "C5127802",
+  "stock": 0,
+  "model": "RV-3032-C7-32.768kHz-2.5PPM-TA-QC",
+  "lib": "expand"
+ },
+ "LIS2DW12TR": {
+  "lcsc": "C189624",
+  "stock": 12860,
+  "model": "LIS2DW12TR",
+  "lib": "expand"
+ }
+}

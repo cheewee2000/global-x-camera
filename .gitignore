@@ -13,3 +13,5 @@ __pycache__/
 .DS_Store
 Thumbs.db
 .vscode/
+# Flamingo STEP HD exports: about 200 MB each, made again from the board (GET <flamingo>/api/export.step?detail=hd).
+/hardware/flamingo/fab/*-hd.step
